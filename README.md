@@ -20,9 +20,8 @@
 * **Google Cybersecurity Certificate** (em andamento)
 * **Tecnólogo em Defesa Cibernética** - FIAP
 * **Practical Ethical Hacking** - TCM Academy
-* **Treinamento Microsoft 365 Defender Ninja**
+* **Treinamento Microsoft 365 Defender Ninja: Fundamentos**
 * **Certificações Fortinet NSE 1, 2 e 3**
-* **Certificação Splunk**
 * *E diversas outras em Segurança da Informação, Análise de Vulnerabilidades e Threat Hunting (TryHackMe Top 1%)*
 
 ---
